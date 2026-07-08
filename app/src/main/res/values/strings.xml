@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Despiertame!!</string>
+    <string name="alarm_active">Alarma activa</string>
+    <string name="alarm_inactive">Activar alarma</string>
+    <string name="search_hint">Buscar dirección…</string>
+    <string name="radius_label">Radio: %1$s km</string>
+    <string name="arriving">¡Llegando a destino!</string>
+    <string name="dismiss">Apagar</string>
+    <string name="foreground_channel_name">Despiertame - Alarma</string>
+    <string name="foreground_channel_desc">Notificación persistente mientras la alarma está activa</string>
+    <string name="alarm_channel_name">Alarma disparada</string>
+    <string name="alarm_channel_desc">Notificación de alarma al llegar al destino</string>
+    <string name="foreground_notif_text">Alarma activa - esperando llegar a destino</string>
+    <string name="alarm_notif_text">¡Llegaste a tu destino!</string>
+    <string name="perm_location_rationale">Despiertame necesita acceso a tu ubicación para detectar cuándo llegas a tu destino.</string>
+    <string name="perm_background_location_rationale">Para que la alarma funcione aunque la app esté en segundo plano o el celular bloqueado, necesitamos acceso a tu ubicación en segundo plano.</string>
+    <string name="perm_notification_rationale">Necesitamos permiso para mostrarte notificaciones cuando llegues a tu destino.</string>
+    <string name="perm_battery_rationale">Para que la alarma funcione de forma confiable, excluye Despiertame de la optimización de batería.</string>
+    <string name="skip">Omitir</string>
+    <string name="next">Siguiente</string>
+    <string name="finish">Finalizar</string>
+    <string name="grant">Conceder permiso</string>
+    <string name="favorites_title">Favoritos</string>
+    <string name="favorites_empty">No tenés favoritos guardados.\nSeleccioná un destino y toca "Guardar como favorito".</string>
+    <string name="favorites_add">Guardar como favorito</string>
+    <string name="favorites_use">Usar</string>
+    <string name="favorites_delete">Eliminar favorito</string>
+    <string name="favorites_max">Máximo 10 favoritos alcanzado</string>
+    <string name="favorite_name_hint">Nombre del favorito</string>
+    <string name="profile_title">Tu perfil</string>
+    <string name="profile_nickname">Nickname</string>
+    <string name="profile_nickname_placeholder">Tu nombre aquí</string>
+    <string name="profile_pick_photo">Elegir foto</string>
+    <string name="profile_change_photo">Cambiar foto</string>
+    <string name="profile_save">Guardar</string>
+    <string name="theme_system">Sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+    <string name="dest_selected">Destino seleccionado</string>
+    <string name="save_favorite_dialog_title">Guardar favorito</string>
+    <string name="save_favorite_name_hint">Nombre del destino</string>
+    <string name="save_favorite_cancel">Cancelar</string>
+    <string name="save_favorite_save">Guardar</string>
+    <string name="favorite_saved">Destino guardado como favorito</string>
+    <string name="no_name">Sin nombre</string>
+</resources>
