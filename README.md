@@ -22,7 +22,6 @@ Pick a destination on the map, set a geofence radius, and the app will wake you 
 - **Foreground service** — works in background and after reboot
 - **Favorites** — save up to 10 favorite destinations
 - **User profile** — set a nickname and avatar photo displayed on the map
-- **Dark / Light / System theme** with fullscreen mode
 - **Step-by-step permission onboarding** — location, notifications, battery optimization
 - **Custom alarm sound** support (defaults to system ringtone)
 
